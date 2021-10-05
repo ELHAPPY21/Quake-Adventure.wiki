@@ -1,1 +1,1 @@
-![TRAPBOX](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Untitled%20drawing.pdf)
+![](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Untitled%20drawing.pdf)
