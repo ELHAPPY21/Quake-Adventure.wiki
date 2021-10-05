@@ -1,1 +1,1 @@
-![map](file:///C:/Users/codbo/Downloads/ice.jpg)
+![TRAPBOX](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Untitled%20drawing.pdf)
