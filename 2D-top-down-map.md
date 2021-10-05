@@ -1,1 +1,1 @@
-![](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Untitled%20drawing.pdf)
+[Untitled drawing.pdf](https://github.com/ELHAPPY21/Quake-Adventure/files/7284317/Untitled.drawing.pdf)
