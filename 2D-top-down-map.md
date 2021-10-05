@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fthesportsrush.com%2Ficebox-riot-games-reveal-a-new-map-for-valorant%2F&psig=AOvVaw2-QtVp-9MbQ5lkIyBBDueM&ust=1633507854571000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKD9rYzpsvMCFQAAAAAdAAAAABAD)Welcome to the Quake-Adventure wiki!
+![](file:///C:/Users/codbo/Downloads/ice.jpg)
