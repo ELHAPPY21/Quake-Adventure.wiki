@@ -1,1 +1,2 @@
 Welcome to the Quake-Adventure wiki!
+The project is basically a competitive 2-4 player death match on Quake. The name of my map is called TrapBox basically the players will have to avoid a bunch of traps laid out across the map. This map challenges players to avoid the traps but also maintain their focus on killing the other players. I took some inspiration from the map IceBox on Valorant.
