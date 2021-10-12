@@ -1,1 +1,1 @@
-.
+My map utilizes full cover a lot you can see these all around the map its something that is a big part of the map and players can use these to hide from gunfire. There is no half cover in this map and the set minimum path width in this map is at least 10 blocks wide. This map doesn't really utilize jumping that much and for the most part its running around.
