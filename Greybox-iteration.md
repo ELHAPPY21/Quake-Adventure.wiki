@@ -1,1 +1,5 @@
-.
+I changed the design of my layout by making the corridors wider when I playtested it I got feedback that they were too narrow. I also added some items on the second floor to give people a reason to go up there because people didn't really go up to the second level since there was nothing there. I also added more cover in the middle area which was a big problem because it was wide open and people would die really fast. Some architectural details that I added were more pillars.
+![](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Screenshot%20(65).png) 
+![](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Screenshot%20(66).png)
+![](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Screenshot%20(67).png)
+![](https://github.com/ELHAPPY21/Quake-Adventure/blob/main/Wiki_Images/Screenshot%20(68).png)
