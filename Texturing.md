@@ -1,1 +1,2 @@
 # Immersion and theme
+My goal when choosing textures was to pick textures that made it seem like the player is in some kind of ruin trapped and they cant escape. So i basically picked textures like really old stone.
